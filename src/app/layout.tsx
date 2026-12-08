@@ -1,8 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Nav from "@/components/Nav"
-import Footer from "@/components/Footer"
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,11 +15,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cruzcode",
-  description: "A site where Jose Cruz displays speaks on his coding career and displays his work",
+  title: "Jose Cruz | Full Stack Engineer",
+  description: "Portfolio of Jose Cruz, a full stack software engineer building scalable, user-focused web applications.",
   icons: {
-    icon: '/favicon.ico'
-  }
+    icon: "/favicon.ico",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#09090b",
 };
 
 export default function RootLayout({
@@ -30,13 +37,14 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-black text-white`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
       >
-        <main className="min-h-screen flex flex-col justify-between">
+        <div className="relative min-h-screen flex flex-col overflow-x-clip">
+          <div aria-hidden className="bg-backdrop pointer-events-none absolute inset-x-0 top-0 h-[48rem] -z-10" />
           <Nav />
-          <div>{children}</div>
+          <main className="flex-1">{children}</main>
           <Footer />
-        </main>
+        </div>
       </body>
     </html>
   );
