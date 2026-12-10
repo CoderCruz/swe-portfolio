@@ -17,7 +17,25 @@ export const allProjects: Project[] = [
     tech: ['TypeScript', 'React', 'Vite', 'TailwindCSS', 'Riot API', 'React Router', 'Axios'],
     site: 'https://lolstats-nine.vercel.app',
     github: 'https://github.com/CoderCruz/LOLSTATS/'
-  }, 
+  },
+  {
+    slug: 'nest-navigate',
+    title: 'NestNavigate',
+    description: 'NestNavigate is a full-stack learning progress tracker. It features user registration, login, and authenticated access to personalized learning modules. Users can track lesson completion, earn coins, and view progress in a clean dashboard UI. Built with FastAPI on the backend and React on the frontend, the app demonstrates real-world RESTful API design, JWT authentication, database integration, and modern deployment strategies.',
+    image: '/nestnavigate.png', 
+    tech: ['TypeScript', 'React', 'Vite', 'TailwindCSS', 'FastAPI', 'Pydantic', 'SQLAlchemy', 'JWT', 'SQLite', 'Axios'],
+    site: 'https://nest-navigate-nine.vercel.app', 
+    github: 'https://github.com/CoderCruz/nestNavigate'
+  },
+  {
+    slug: 'jose-swe-portfolio',
+    title: 'Jose SWE portfolio',
+    description: 'My personal portfolio showcases selected projects, technical skills, and professional experience as a fullstack software engineer. It’s designed to highlight my strengths in building scalable web applications, with an emphasis on clean UI, responsive design, and modern development practices.',
+    image: '/sweportfolio.png',
+    tech: ['JavaScript', 'Node.js', 'Next.js', 'Tailwindcss', 'HTML', 'CSS'], 
+    site: 'https://www.cruzcode.app',
+    github: 'https://github.com/CoderCruz/swe-portfolio'
+  },
   {
     slug: 'very-possible-game',
     title: 'Very Possible Game',
@@ -36,4 +54,15 @@ export const allProjects: Project[] = [
     site: '',
     github: 'https://github.com/CoderCruz/node-note-app/tree/master'
   },
+  {
+    slug: 'the-book-store',
+    title: 'The Book Store',
+    description: 'Book Store is a public web app that lets users browse a library of books, add new titles, delete entries, and view individual book details. It features full CRUD functionality and a clean, responsive UI, with separate deployments for the frontend and backend to ensure smooth performance and scalability.',
+    image: '/bookstore.png',
+    tech: ['JavaScript', 'Node.js', 'MongoDB', 'Express.js', 'React.js', 'Vite', 'CSS', 'HTML', 'Tailwindcss'], 
+    site: 'https://book-store-teal-sigma.vercel.app',
+    github: 'https://github.com/CoderCruz/book-store'
+  },
+  
+  
 ]
